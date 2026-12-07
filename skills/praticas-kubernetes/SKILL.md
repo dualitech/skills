@@ -40,7 +40,7 @@ kubectl apply --dry-run=server -f <arquivo-ou-pasta>   # valida no API server, i
 kubectl diff -f <arquivo-ou-pasta>                     # mostra o que mudaria
 ```
 
-Sem cluster disponível, use `kubeconform -strict -summary <arquivos>` (se instalado) e diga que a validação foi só de esquema. Confira também, com o seletor do Service, se ele encontraria os Pods do Deployment.
+Sem cluster disponível, valide o esquema com `kubeconform -strict -summary <arquivos>`. Sem o kubeconform instalado e com Docker disponível, rode-o por container (`docker run --rm -v "$PWD":/w -w /w ghcr.io/yannh/kubeconform -strict -summary <arquivos>`) e remova a imagem no fim se ela não existia antes. Diga que a validação foi só de esquema. Confira também, com o seletor do Service, se ele encontraria os Pods do Deployment.
 
 Aplicar (`kubectl apply`) só quando o usuário pedir, mostrando antes o contexto e o namespace de destino (`kubectl config current-context`).
 

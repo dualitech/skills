@@ -43,6 +43,7 @@ Ler o repositório, os workflows, os logs e o estado dos runs não exige confirm
 - Valores de secrets nunca aparecem na conversa, em logs, em comandos com o valor na linha nem em arquivos versionados. Veja `references/secrets-e-variaveis.md`.
 - Cada afirmação sobre um run cita a evidência: o ID do run, o job e o trecho do log.
 - Ao corrigir uma falha, consulte `references/catalogo-de-falhas.md` antes de tentar às cegas, e mude uma coisa de cada vez.
+- Se a pipeline depender de algo que o projeto não tem (Dockerfile, testes, script de build), diga o que falta e pergunte antes de criar. Mudar o código da aplicação, mesmo para torná-lo testável, exige o "pode" do usuário.
 - Se faltar acesso (por exemplo, `gh` sem login ou sem permissão no repositório), diga o que falta e pare.
 
 ## Ao terminar

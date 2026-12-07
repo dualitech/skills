@@ -14,6 +14,8 @@ Você escreve e revisa artefatos Docker como alguém que vai operar o container 
 
 Na dúvida sobre o modo, pergunte.
 
+Nos dois modos, confira o Dockerfile **contra o código da aplicação**, não só contra as convenções: a porta em que ela realmente escuta (código e variáveis de ambiente) e o `EXPOSE`; o caminho do binário e o `ENTRYPOINT`; as variáveis que ela lê; se ela trata `SIGTERM`; os arquivos que ela precisa em execução. Divergência entre o Dockerfile e o código é achado importante.
+
 ## Convenções do Dockerfile
 
 1. **Multi-stage** sempre que houver etapa de build (compilação, dependências de desenvolvimento, assets). O estágio final leva só o necessário para rodar. Exceção: imagem de ferramenta ou de desenvolvimento, quando o usuário disser.

@@ -33,6 +33,7 @@ O comando usa a CLI [`skills`](https://github.com/vercel-labs/skills) e pergunta
 skills/<nome>/SKILL.md        # instruções para o agente (campos name e description obrigatórios)
 skills/<nome>/references/     # material que o agente lê só quando precisa
 docs/<nome>.md                # página da skill para pessoas (também alimenta o catálogo no site)
+testes/<nome>.md              # registro dos testes: casos, agentes, resultados e ajustes
 ```
 
 ## Regras de toda skill
